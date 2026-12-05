@@ -1,6 +1,6 @@
 ### Hi, I'm Pu (Grey D. here on GitHub) 👋
 
-I run product, design and delivery for consumer apps and client software in Vietnam and Korea, and I build most of it with AI coding agents, and I decide what ships.
+I run product, design and delivery for consumer apps and client software in Vietnam and Korea, and I build most of it with AI coding agents, and I decide what ships. My usual crew: Claude Code, Codex, Grok Build, Antigravity, OpenCode and Muse Code, coordinated from T3 Code, each picked for the job it does best.
 
 **Products**
 
